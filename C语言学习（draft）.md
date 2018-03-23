@@ -8,12 +8,13 @@
         操作符；
         程序设计与调试
 2.	流（过程）控制（课本5.3~6.4）
-a.	if .. else
-b.	for
-c.	while
-d.	break and continue
-e.	switch
-f.	程序设计与调试
+
+        if .. else；
+        for；
+        while；
+        break and continue；
+        switch；
+        程序设计与调试
 3.	函数（课本8.1~8.10）
 a.	基本用法
 b.	用户自定义函数
