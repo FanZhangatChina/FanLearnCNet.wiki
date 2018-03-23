@@ -1,3 +1,10 @@
+By Fan.Zhang
+
+Initial Version: 2018-03-23
+
+Reference: 
+Learn C: https://www.programiz.com/c-programming#learn-c-right-way
+
 1.	基础（课本1.1~5.2）
 
         1.简介（历史、方法、环境搭建等）；
